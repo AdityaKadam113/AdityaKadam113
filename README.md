@@ -1,4 +1,4 @@
-## 👨‍💻 Professional Introduction
+## 👨‍💻 About Me
 Aspiring AI Engineer | Machine Learning | Data Science | Generative AI | Agentic Ai | 
 I am a Computer Engineering student passionate about Artificial Intelligence, Data Science, and building intelligent software solutions.
 
