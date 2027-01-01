@@ -1,15 +1,5 @@
-\<h1 align="center">Hi, I'm Aditya Kadam 👋\</h1>
-
-\<h3 align="center"> AI Engineer | Data Scientist | Generative AI Engineer | Agentic AI Engineer \</h3>
-
-\<p align="center"> Building intelligent, data-driven, and autonomous AI solutions through Machine Learning, Deep Learning, NLP, LLMs, RAG, and Agentic AI. \</p>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Data+Science+%26+Machine+Learning;Generative+AI+%26+LLMs;RAG+%26+Agentic+AI;Building+Real-World+AI+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence;Data+Science+%26+Machine+Learning;Generative+AI+%26+LLMs;RAG+%26+Agentic+AI;Building+Real-World+AI+Solutions)" /> \</p>
-
----
-
 ## 👨‍💻 Professional Introduction
-
+Aspiring AI Engineer | Machine Learning | Data Science | Generative AI | Agentic Ai | 
 I am a Computer Engineering student passionate about Artificial Intelligence, Data Science, and building intelligent software solutions.
 
 My interests span the complete AI development lifecycle, from data analysis and predictive modeling to deep learning, natural language processing, and autonomous AI agent development.
